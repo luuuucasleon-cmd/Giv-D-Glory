@@ -104,7 +104,7 @@ class Config:
 
     BRAND = "OWNER SAKIN"
     PASSWORD_PREFIX = "MATRIX"
-    NICK_PREFIX = "ᴍᴀᴛʀɪx"
+    NICK_PREFIX = "@Sakin_xD"
 
 
 REGIONAL_IPS = {
